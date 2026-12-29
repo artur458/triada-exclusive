@@ -29,7 +29,12 @@ jobs:
         id: stats
         continue-on-error: true
         shell: pwsh
-        run: ./update-stats.ps1
+        run: |
+          try { ./update-stats.ps1 }
+          catch {
+            Write-Host "::error::Shop figures: $("$($_.Exception.Message)" -replace "`r|`n", ' ')"
+            exit 1
+          }
 
       - name: Загрузить товары с Uzum
         id: update
