@@ -117,3 +117,22 @@ $('#form').addEventListener('submit', (e) => {
 });
 
 $('#year').textContent = new Date().getFullYear();
+
+// Рейтинг, заказы и отзывы с Uzum (stats.json обновляется вместе с товарами)
+const plural = (n, one, few, many) => {
+  const d = n % 10, h = n % 100;
+  if (d === 1 && h !== 11) return one;
+  return d >= 2 && d <= 4 && (h < 12 || h > 14) ? few : many;
+};
+
+fetch('stats.json', { cache: 'no-cache' })
+  .then((r) => (r.ok ? r.json() : Promise.reject()))
+  .then((s) => {
+    const orders = parseInt(String(s.orders).replace(/\D/g, ''), 10);
+    $('#stat-rating').textContent = s.rating;
+    $('#stat-orders').textContent = s.orders;
+    $('#stat-orders-label').textContent = plural(orders, 'заказ', 'заказа', 'заказов');
+    $('#stat-reviews').textContent = s.reviews;
+    $('#stat-reviews-label').textContent = plural(s.reviews, 'отзыв', 'отзыва', 'отзывов');
+  })
+  .catch(() => {});
