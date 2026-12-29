@@ -168,3 +168,9 @@ h3{font-size:1.6rem}
 
 .more{display:flex;margin:28px auto 0}
 .more[hidden]{display:none}
+
+.search{max-width:520px;margin:0 auto 30px}
+.search input{width:100%;min-height:52px;padding:12px 22px;border:1px solid #d8cbe0;border-radius:99px;background:var(--white);font:500 1rem var(--sans);color:var(--ink)}
+.search input:focus{outline:2px solid var(--blue);border-color:transparent}
+.empty{text-align:center;color:var(--muted);margin-bottom:20px}
+.empty[hidden]{display:none}

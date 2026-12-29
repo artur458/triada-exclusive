@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -62,10 +62,10 @@
         <h2>Всё для окон, стола и дивана</h2>
       </div>
       <div class="cats">
-        <a class="cat reveal" style="--c:#0a8fe0" href="#catalog" data-go="curtains"><h3>Шторы и тюль</h3><p>Римские шторы, «Кораблик» и пошив в салоне штор.</p></a>
-        <a class="cat reveal" style="--c:#ff0a7a" href="#catalog" data-go="pillows"><h3>Наволочки</h3><p>Жаккард и матовый атлас, на молнии, комплекты.</p></a>
-        <a class="cat reveal" style="--c:#ffb300" href="#catalog" data-go="table"><h3>Для стола</h3><p>Салфетки, раннеры и грелки на чайник.</p></a>
-        <a class="cat reveal" style="--c:#8fb000" href="#catalog" data-go="seats"><h3>Сидушки и коврики</h3><p>Стёганые подушки на стулья и универсальные коврики.</p></a>
+        <a class="cat reveal" style="--c:#0a8fe0" href="#catalog"><h3>Шторы и тюль</h3><p>Римские шторы, «Кораблик» и пошив в салоне штор.</p></a>
+        <a class="cat reveal" style="--c:#ff0a7a" href="#catalog"><h3>Наволочки</h3><p>Жаккард и матовый атлас, на молнии, комплекты.</p></a>
+        <a class="cat reveal" style="--c:#ffb300" href="#catalog"><h3>Для стола</h3><p>Салфетки, раннеры и грелки на чайник.</p></a>
+        <a class="cat reveal" style="--c:#8fb000" href="#catalog"><h3>Сидушки и коврики</h3><p>Стёганые подушки на стулья и универсальные коврики.</p></a>
       </div>
     </div>
   </section>
@@ -77,13 +77,10 @@
         <h2>Популярные товары</h2>
         <p>Нажмите на товар — откроется его страница на Uzum, где можно оформить заказ.</p>
       </div>
-      <div class="filters" role="group" aria-label="Фильтр товаров">
-        <button class="chip is-active" data-filter="all">Все</button>
-        <button class="chip" data-filter="curtains">Шторы</button>
-        <button class="chip" data-filter="pillows">Наволочки</button>
-        <button class="chip" data-filter="table">Для стола</button>
-        <button class="chip" data-filter="seats">Сидушки и коврики</button>
+      <div class="search">
+        <input id="search" type="search" placeholder="Поиск: наволочка, штора, платье…" aria-label="Поиск по товарам" autocomplete="off">
       </div>
+      <p class="empty" id="empty" hidden>Ничего не нашлось. Попробуйте другое слово или посмотрите <a href="https://uzum.uz/ru/shop/triada" target="_blank" rel="noopener">весь магазин на Uzum</a>.</p>
       <div class="products" id="products"></div>
       <p class="note">Цены указаны по данным Uzum Market на 29.12.2026 и могут измениться. Актуальная цена — на странице товара.</p>
       <div class="center">
@@ -143,6 +140,6 @@
   <a href="https://t.me/Triadaexcluziv" target="_blank" rel="noopener">Telegram</a>
 </div>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>

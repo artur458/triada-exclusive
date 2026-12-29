@@ -1,6 +1,6 @@
 # Loads products from the official Uzum Seller API and writes products.json.
 # The API key comes from the UZUM_API_KEY environment variable (GitHub secret). Never put it in this file.
-# Only public fields go to products.json: id, title, price, photo.
+# Only public fields go to products.json: id, title (Russian and Uzbek), price, photo.
 param(
     [string]$OutFile = 'products.json',
     [string]$BaseUrl = 'https://api-seller.uzum.uz/api/seller-openapi'
@@ -20,6 +20,23 @@ function Get-Api([string]$path) {
     [Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()) | ConvertFrom-Json
 }
 
+# The seller API returns Uzbek names. The Russian name is read from the public product page
+# and remembered in products.json, so only new or renamed products are requested again.
+$known = @{}
+if (Test-Path -LiteralPath $OutFile) {
+    $old = [IO.File]::ReadAllText((Resolve-Path -LiteralPath $OutFile).Path) | ConvertFrom-Json
+    foreach ($o in $old) { if ($o.ru) { $known["$($o.id)|$($o.uz)"] = [string]$o.title } }
+}
+function Get-RussianTitle([long]$id) {
+    try {
+        $r = Invoke-WebRequest -Uri "https://uzum.uz/ru/product/tovar-$id" -UseBasicParsing -TimeoutSec 30
+        $html = [Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray())
+        # page title looks like "<name> za <price> sum ... Uzum Market" (in Russian)
+        if ($html -match '<title[^>]*>\s*(.+?)\s+\u0437\u0430\s+[\d\s\u00a0]+\u0441\u0443\u043c') { return [Net.WebUtility]::HtmlDecode($Matches[1]) }
+    } catch { Write-Host "No Russian name for $id" }
+    return $null
+}
+
 $products = New-Object System.Collections.ArrayList
 $shops = Get-Api '/v1/shops'
 foreach ($shop in $shops) {
@@ -33,9 +50,16 @@ foreach ($shop in $shops) {
             if ($skus.Count -eq 0) { continue }
             $prices = @($skus | ForEach-Object { [long]$_.price } | Sort-Object)
             $image = @($p.previewImg, $p.image, $skus[0].previewImage) | Where-Object { $_ -like 'https://*' } | Select-Object -First 1
+            # the API gives an 80px thumbnail; the same photo exists in 540px
+            $image = [string]$image -replace '/t_product_\d+_(low|high)\.jpg$', '/t_product_540_high.jpg'
+            $uz = [string]$p.title
+            $ru = $known["$($p.productId)|$uz"]
+            if (-not $ru) { $ru = Get-RussianTitle $p.productId; Start-Sleep -Milliseconds 300 }
             [void]$products.Add([ordered]@{
                 id    = [long]$p.productId
-                title = [string]$p.title
+                title = $(if ($ru) { $ru } else { $uz })
+                uz    = $uz
+                ru    = [bool]$ru
                 price = $prices[0]
                 from  = ($prices[0] -ne $prices[-1])
                 image = [string]$image

@@ -22,34 +22,31 @@ const grid = $('#products');
 // Запасной список выше показывается, пока нет products.json с товарами из Uzum.
 const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
-function category(title) {
-  const t = title.toLowerCase();
-  if (/штор|тюл|занавес/.test(t)) return 'curtains';
-  if (/наволоч/.test(t)) return 'pillows';
-  if (/салфет|раннер|скатерт|грелк/.test(t)) return 'table';
-  if (/сидуш|коврик|подушк/.test(t)) return 'seats';
-  return 'other';
-}
-
-let items = PRODUCTS.map(([cat, title, price, old, img, slug]) => ({
-  cat, title, price, old, from: false,
+let items = PRODUCTS.map(([, title, price, old, img, slug]) => ({
+  title, price, old, from: false,
   image: `https://images.uzum.uz/${img}/t_product_540_high.jpg`,
   url: `https://uzum.uz/ru/product/${slug}`,
 }));
-let current = 'all';
+let query = '';
 let limit = 12;
 
 const more = document.createElement('button');
 more.type = 'button';
 more.className = 'btn btn--ghost more';
 more.textContent = 'Показать ещё';
-more.addEventListener('click', () => { limit += 12; render(current); });
+more.addEventListener('click', () => { limit += 12; render(); });
 
-function render(filter) {
-  if (filter !== current) limit = 12;
-  current = filter;
-  const found = items.filter((p) => filter === 'all' || p.cat === filter);
+// ё и е считаются одной буквой, разные апострофы в узбекских словах не мешают
+const normalize = (s) => String(s).toLowerCase().replace(/ё/g, 'е').replace(/['‘’ʻ`]/g, '');
+
+function render() {
+  const words = normalize(query).split(/\s+/).filter(Boolean);
+  const found = items.filter((p) => {
+    const text = normalize(`${p.title} ${p.uz || ''}`);
+    return words.every((w) => text.includes(w));
+  });
   more.hidden = found.length <= limit;
+  $('#empty').hidden = found.length > 0;
   grid.innerHTML = found.slice(0, limit)
     .map((p, i) => `
       <a class="card" style="animation-delay:${(i % 12) * 60}ms" href="${escapeHtml(p.url)}" target="_blank" rel="noopener">
@@ -72,27 +69,21 @@ fetch('products.json', { cache: 'no-cache' })
   .then((list) => {
     if (!Array.isArray(list) || !list.length) return;
     items = list.map((p) => ({
-      cat: category(p.title), title: p.title, price: p.price, old: 0, from: p.from, image: p.image,
+      title: p.title, uz: p.uz, price: p.price, old: 0, from: p.from, image: p.image,
       url: `https://uzum.uz/ru/product/tovar-${Number(p.id)}`,
     }));
-    render(current);
+    render();
     const note = $('.note');
     if (note) note.textContent = 'Список товаров обновляется автоматически из нашего магазина на Uzum. Актуальная цена — на странице товара.';
   })
   .catch(() => {});
 
-function setFilter(filter) {
-  document.querySelectorAll('.chip').forEach((c) => {
-    const active = c.dataset.filter === filter;
-    c.classList.toggle('is-active', active);
-    c.setAttribute('aria-pressed', active);
-  });
-  render(filter);
-}
-setFilter('all');
-document.querySelectorAll('.chip').forEach((c) => c.addEventListener('click', () => setFilter(c.dataset.filter)));
-document.querySelectorAll('[data-go]').forEach((a) => a.addEventListener('click', () => setFilter(a.dataset.go)));
-
+render();
+$('#search').addEventListener('input', (e) => {
+  query = e.target.value;
+  limit = 12;
+  render();
+});
 // Мобильное меню
 const burger = $('#burger');
 const nav = $('#nav');
