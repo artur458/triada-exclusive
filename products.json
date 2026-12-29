@@ -5,6 +5,7 @@
     "uz": "Yostiqsimon yostiq",
     "ru": true,
     "price": 136000,
+    "old": 0,
     "from": true,
     "image": "https://images.uzum.uz/cql0q64qvsse8letv58g/t_product_540_high.jpg"
   },
@@ -14,6 +15,7 @@
     "uz": "Dekorativ yostiqlar uchun yostiq jildi",
     "ru": true,
     "price": 162000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cqqdl37iraatfg8arjq0/t_product_540_high.jpg"
   },
@@ -23,6 +25,7 @@
     "uz": "Dekorativ yostiqlar uchun yostiq jildi",
     "ru": true,
     "price": 136000,
+    "old": 0,
     "from": true,
     "image": "https://images.uzum.uz/cqusfplbntafgos2ad40/t_product_540_high.jpg"
   },
@@ -32,6 +35,7 @@
     "uz": "Dekorativ yostiq uchun jild",
     "ru": true,
     "price": 136000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cr6rnflbnta1ogm7fm9g/t_product_540_high.jpg"
   },
@@ -41,6 +45,7 @@
     "uz": "Dekorativ yostiq uchun jild",
     "ru": true,
     "price": 140000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cr9klvs2gps3jqbel8lg/t_product_540_high.jpg"
   },
@@ -50,6 +55,7 @@
     "uz": "Dekorotiv yostiqlar uchun jildlar",
     "ru": true,
     "price": 70000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/crbijqvs09cvvbjqakl0/t_product_540_high.jpg"
   },
@@ -59,6 +65,7 @@
     "uz": "Dekorativ yostiq uchun jild",
     "ru": true,
     "price": 168000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cre3one0t1lqb8aqk68g/t_product_540_high.jpg"
   },
@@ -68,6 +75,7 @@
     "uz": "Dekorativ yostiqlar uchun jild",
     "ru": true,
     "price": 82000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cre3sjvs09cvvbjqtsrg/t_product_540_high.jpg"
   },
@@ -77,6 +85,7 @@
     "uz": "Dekorativ yostiqlar uchun jild",
     "ru": true,
     "price": 70000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/crk877s3t0q1s5n3th70/t_product_540_high.jpg"
   },
@@ -86,6 +95,7 @@
     "uz": "Dekorativ yostiqlar uchun jild",
     "ru": true,
     "price": 80000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/crk970k3t0q1s5n3tlbg/t_product_540_high.jpg"
   },
@@ -95,6 +105,7 @@
     "uz": "Dekorativ yostiqlar uchun jild",
     "ru": true,
     "price": 70000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/crluu8shug2lhicnfamg/t_product_540_high.jpg"
   },
@@ -104,6 +115,7 @@
     "uz": "Dekorotiv yostiqlar uchun jildlar",
     "ru": true,
     "price": 84900,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/crvahobi153t30uo35rg/t_product_540_high.jpg"
   },
@@ -113,6 +125,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 162000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cs56qnffrr8f0ihukl20/t_product_540_high.jpg"
   },
@@ -122,6 +135,7 @@
     "uz": "Uy uchun dekorativ yostiq",
     "ru": true,
     "price": 179000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cs57b0ufh2vj1qtk2fbg/t_product_540_high.jpg"
   },
@@ -131,6 +145,7 @@
     "uz": "Dekorotiv yostiqlar uchun jildlar",
     "ru": true,
     "price": 59000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/csdptelpq3ghb2qkvvhg/t_product_540_high.jpg"
   },
@@ -140,6 +155,7 @@
     "uz": "Yangi yil dasturxonlari",
     "ru": true,
     "price": 206000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/csk8veb4nkdv7h9j68g0/t_product_540_high.jpg"
   },
@@ -149,6 +165,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 70000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/csti8jrvgbkpg1nmuso0/t_product_540_high.jpg"
   },
@@ -158,6 +175,7 @@
     "uz": "Yostiqlar uchun dekorativ yostiq jild",
     "ru": true,
     "price": 83000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/ct7hof6i4n3ehka227ag/t_product_540_high.jpg"
   },
@@ -167,6 +185,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 83000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/ct7i2fei4n3ehka22bt0/t_product_540_high.jpg"
   },
@@ -176,6 +195,7 @@
     "uz": "Yangi yil dasturxonlari",
     "ru": true,
     "price": 206000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/ct7idutpb7f7ago6ufm0/t_product_540_high.jpg"
   },
@@ -185,6 +205,7 @@
     "uz": "Qizaloq uchun bayram libosi",
     "ru": true,
     "price": 222000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/ctk1lu4opsf31vcrh0l0/t_product_540_high.jpg"
   },
@@ -194,6 +215,7 @@
     "uz": "Qizlar uchun bayram libosi",
     "ru": true,
     "price": 222000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/ctk2o84opsf31vcrhbpg/t_product_540_high.jpg"
   },
@@ -203,6 +225,7 @@
     "uz": "Stol uchun past trayerlar",
     "ru": true,
     "price": 150000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cv5gsjlpb7f9qcng94lg/t_product_540_high.jpg"
   },
@@ -212,6 +235,7 @@
     "uz": "Stol uchun past trayerlar",
     "ru": true,
     "price": 65000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cv5hb1tpb7f9qcng9adg/t_product_540_high.jpg"
   },
@@ -221,6 +245,7 @@
     "uz": "Asboblar uchun cho‘ntakli likopchalar",
     "ru": true,
     "price": 140000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/cv84v4lpb7f9qcngv5m0/t_product_540_high.jpg"
   },
@@ -230,6 +255,7 @@
     "uz": "Servis salfetkalari",
     "ru": true,
     "price": 162000,
+    "old": 0,
     "from": true,
     "image": "https://images.uzum.uz/cva5outpb7f9qcnhig0g/t_product_540_high.jpg"
   },
@@ -239,6 +265,7 @@
     "uz": "Stol uchun salfetkalar",
     "ru": true,
     "price": 57000,
+    "old": 0,
     "from": true,
     "image": "https://images.uzum.uz/cval796i4n36ls3uvhmg/t_product_540_high.jpg"
   },
@@ -248,6 +275,7 @@
     "uz": "Stol uchun salfetkalar",
     "ru": true,
     "price": 162000,
+    "old": 0,
     "from": true,
     "image": "https://images.uzum.uz/cvalt9lpb7f9qcnhmgmg/t_product_540_high.jpg"
   },
@@ -257,6 +285,7 @@
     "uz": "Choynak isitgichi",
     "ru": true,
     "price": 144000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d054ucui4n37npaq2leg/t_product_540_high.jpg"
   },
@@ -266,6 +295,7 @@
     "uz": "Koʻylak",
     "ru": true,
     "price": 298000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d0s48non274j5scovdg0/t_product_540_high.jpg"
   },
@@ -275,6 +305,7 @@
     "uz": "Koʻylak",
     "ru": true,
     "price": 290000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d0s4kpb3uvph50a0cp80/t_product_540_high.jpg"
   },
@@ -284,6 +315,7 @@
     "uz": "Koʻylak",
     "ru": true,
     "price": 298000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d0s4qpb3uvph50a0cs5g/t_product_540_high.jpg"
   },
@@ -293,6 +325,7 @@
     "uz": "Koʻylak",
     "ru": true,
     "price": 290000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d0s50fgn274j5scovpd0/t_product_540_high.jpg"
   },
@@ -302,6 +335,7 @@
     "uz": "Koʻylak",
     "ru": true,
     "price": 298000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d0s55h27s4fo7mqbfgg0/t_product_540_high.jpg"
   },
@@ -311,6 +345,7 @@
     "uz": "Koʻylak",
     "ru": true,
     "price": 290000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d0s5a78n274j5scovts0/t_product_540_high.jpg"
   },
@@ -320,6 +355,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 280000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d106l0on274lpu386bmg/t_product_540_high.jpg"
   },
@@ -329,6 +365,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 250000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d106ua33uvpglcmal9mg/t_product_540_high.jpg"
   },
@@ -338,6 +375,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 250000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1071t33uvpglcmalaq0/t_product_540_high.jpg"
   },
@@ -347,6 +385,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 250000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1076oa7s4fq7e8u548g/t_product_540_high.jpg"
   },
@@ -356,6 +395,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 250000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d13v6ion274lpu38pp1g/t_product_540_high.jpg"
   },
@@ -365,6 +405,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 305000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d13vbaq7s4fr083f2kf0/t_product_540_high.jpg"
   },
@@ -374,6 +415,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 199000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1839gon274lpu39o2q0/t_product_540_high.jpg"
   },
@@ -383,6 +425,7 @@
     "uz": "Dekorativ yostiq sumkasi",
     "ru": true,
     "price": 83000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1a2e6a7s4fup34anu80/t_product_540_high.jpg"
   },
@@ -392,6 +435,7 @@
     "uz": "Dekorativ yostiq sumkasi",
     "ru": true,
     "price": 162000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1akl5b3uvppu2acnffg/t_product_540_high.jpg"
   },
@@ -401,6 +445,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 79000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1daeeil822itp16rrpg/t_product_540_high.jpg"
   },
@@ -410,6 +455,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 78000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1eo08i1146jmb903k70/t_product_540_high.jpg"
   },
@@ -419,6 +465,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 75000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1ftk32l822nnunheqc0/t_product_540_high.jpg"
   },
@@ -428,6 +475,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 83000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1fv9da1146jmb90cdtg/t_product_540_high.jpg"
   },
@@ -437,6 +485,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 73000,
+    "old": 0,
     "from": false,
     "image": "https://images.uzum.uz/d1g0a8il822nnunhfnsg/t_product_540_high.jpg"
   },
@@ -446,6 +495,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 89000,
+    "old": 90000,
     "from": false,
     "image": "https://images.uzum.uz/d288vkfiub3br320uo00/t_product_540_high.jpg"
   },
@@ -455,6 +505,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 80000,
+    "old": 85000,
     "from": false,
     "image": "https://images.uzum.uz/d3000ifiub35i07k8t60/t_product_540_high.jpg"
   },
@@ -464,6 +515,7 @@
     "uz": "Taburet o'rindiqlari bilan jihozlangan stul o'rindiqlari",
     "ru": true,
     "price": 425000,
+    "old": 450000,
     "from": false,
     "image": "https://images.uzum.uz/d323jp7iub35i07ksppg/t_product_540_high.jpg"
   },
@@ -473,6 +525,7 @@
     "uz": "Stul uchun yostiq",
     "ru": true,
     "price": 430000,
+    "old": 440000,
     "from": false,
     "image": "https://images.uzum.uz/d3mg51gn274r8aok39cg/t_product_540_high.jpg"
   },
@@ -482,6 +535,7 @@
     "uz": "Stul uchun yostiq",
     "ru": true,
     "price": 320000,
+    "old": 340000,
     "from": false,
     "image": "https://images.uzum.uz/d3nmq734eu2imgle7mkg/t_product_540_high.jpg"
   },
@@ -491,6 +545,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 175000,
+    "old": 180000,
     "from": false,
     "image": "https://images.uzum.uz/d410ledsp2tj49o7go30/t_product_540_high.jpg"
   },
@@ -500,6 +555,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 84000,
+    "old": 90000,
     "from": false,
     "image": "https://images.uzum.uz/d411b5lsp2tj49o7h31g/t_product_540_high.jpg"
   },
@@ -509,6 +565,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 160000,
+    "old": 170000,
     "from": false,
     "image": "https://images.uzum.uz/d4120mlsp2tj49o7hbb0/t_product_540_high.jpg"
   },
@@ -518,6 +575,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 184000,
+    "old": 190000,
     "from": false,
     "image": "https://images.uzum.uz/d412nfdv2sjj05os4fr0/t_product_540_high.jpg"
   },
@@ -527,6 +585,7 @@
     "uz": "Stol yuguruvchisi",
     "ru": true,
     "price": 140000,
+    "old": 150000,
     "from": true,
     "image": "https://images.uzum.uz/d49nbv5v2sjo4rvhrhj0/t_product_540_high.jpg"
   },
@@ -536,6 +595,7 @@
     "uz": "Oshxona sochig‘i bilan dasturxon ustidagi ranner",
     "ru": true,
     "price": 180000,
+    "old": 200000,
     "from": false,
     "image": "https://images.uzum.uz/d4c5c1dsp2tr82i4je9g/t_product_540_high.jpg"
   },
@@ -545,6 +605,7 @@
     "uz": "Stol uchun ranner",
     "ru": true,
     "price": 100000,
+    "old": 130000,
     "from": false,
     "image": "https://images.uzum.uz/d57ahbojsv1neacrgdtg/t_product_540_high.jpg"
   },
@@ -554,6 +615,7 @@
     "uz": "Stol uchun ranner",
     "ru": true,
     "price": 150000,
+    "old": 180000,
     "from": false,
     "image": "https://images.uzum.uz/d59c263s2tab83s93krg/t_product_540_high.jpg"
   },
@@ -563,6 +625,7 @@
     "uz": "Stulga o‘tirish",
     "ru": true,
     "price": 140000,
+    "old": 150000,
     "from": false,
     "image": "https://images.uzum.uz/d5l4fit2lln7rsu1vq8g/t_product_540_high.jpg"
   },
@@ -572,6 +635,7 @@
     "uz": "Stol uchun past trayerlar",
     "ru": true,
     "price": 120000,
+    "old": 150000,
     "from": false,
     "image": "https://images.uzum.uz/d5lo2n2i5abomerol7lg/t_product_540_high.jpg"
   },
@@ -581,6 +645,7 @@
     "uz": "Stol uchun ranner",
     "ru": true,
     "price": 120000,
+    "old": 150000,
     "from": false,
     "image": "https://images.uzum.uz/d5sul4r4eu2jdglh489g/t_product_540_high.jpg"
   },
@@ -590,6 +655,7 @@
     "uz": "Stol uchun ranner",
     "ru": true,
     "price": 100000,
+    "old": 150000,
     "from": false,
     "image": "https://images.uzum.uz/d6er350s9rfd9u93ikn0/t_product_540_high.jpg"
   },
@@ -599,6 +665,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 50000,
+    "old": 80000,
     "from": true,
     "image": "https://images.uzum.uz/d6g3bai1146jevjr4ik0/t_product_540_high.jpg"
   },
@@ -608,6 +675,7 @@
     "uz": "Dekorativ yostiqlar uchun jildlar",
     "ru": true,
     "price": 140000,
+    "old": 180000,
     "from": true,
     "image": "https://images.uzum.uz/d6gp29gs9rfd9u94hmmg/t_product_540_high.jpg"
   },
@@ -617,6 +685,7 @@
     "uz": "Qizlar ko‘ylagi",
     "ru": true,
     "price": 150000,
+    "old": 250000,
     "from": true,
     "image": "https://images.uzum.uz/d6gs37gs9rfd9u94jclg/t_product_540_high.jpg"
   },
@@ -626,6 +695,7 @@
     "uz": "Stul uchun yostiq",
     "ru": true,
     "price": 200000,
+    "old": 300000,
     "from": true,
     "image": "https://images.uzum.uz/d6onhc8s9rf3ubr1a1j0/t_product_540_high.jpg"
   },
@@ -635,6 +705,7 @@
     "uz": "Choynak uchun isitgich",
     "ru": true,
     "price": 150000,
+    "old": 300000,
     "from": false,
     "image": "https://images.uzum.uz/d6op80tsp2tohdbe7050/t_product_540_high.jpg"
   },
@@ -644,6 +715,7 @@
     "uz": "Stol uchun ranner",
     "ru": true,
     "price": 140000,
+    "old": 200000,
     "from": false,
     "image": "https://images.uzum.uz/d6opeo8s9rf3ubr1b7u0/t_product_540_high.jpg"
   },
@@ -653,6 +725,7 @@
     "uz": "Choynak uchun isitgich",
     "ru": true,
     "price": 130000,
+    "old": 150000,
     "from": false,
     "image": "https://images.uzum.uz/d76kp721146ojv9b25cg/t_product_540_high.jpg"
   },
@@ -662,6 +735,7 @@
     "uz": "Klassik pardalar",
     "ru": true,
     "price": 150000,
+    "old": 260000,
     "from": true,
     "image": "https://images.uzum.uz/d7h475a1146ojv9fesa0/t_product_540_high.jpg"
   },
@@ -671,6 +745,7 @@
     "uz": "Choynak uchun grelka",
     "ru": true,
     "price": 300000,
+    "old": 600000,
     "from": false,
     "image": "https://images.uzum.uz/d9ovup49g1ku9j5pnjgg/t_product_540_high.jpg"
   },
@@ -680,6 +755,7 @@
     "uz": "Choynak isitgich",
     "ru": true,
     "price": 200000,
+    "old": 300000,
     "from": false,
     "image": "https://images.uzum.uz/d9p0f8i1146g73i36ong/t_product_540_high.jpg"
   },
@@ -689,6 +765,7 @@
     "uz": "Bezakli yostiq jildlari",
     "ru": true,
     "price": 200000,
+    "old": 400000,
     "from": true,
     "image": "https://images.uzum.uz/d9p16r21146g73i379fg/t_product_540_high.jpg"
   },
@@ -698,6 +775,7 @@
     "uz": "\"Kemacha\" pardalari",
     "ru": true,
     "price": 200000,
+    "old": 400000,
     "from": false,
     "image": "https://images.uzum.uz/da22n961464l8lvmta3g/t_product_540_high.jpg"
   },
@@ -707,6 +785,7 @@
     "uz": "Stul uchun yostiq",
     "ru": true,
     "price": 160000,
+    "old": 260000,
     "from": false,
     "image": "https://images.uzum.uz/da47h1nncsnbbghpi800/t_product_540_high.jpg"
   },
@@ -716,6 +795,7 @@
     "uz": "Stul uchun yostiq",
     "ru": true,
     "price": 160000,
+    "old": 260000,
     "from": false,
     "image": "https://images.uzum.uz/da48kvhe6ph0vlhqt3p0/t_product_540_high.jpg"
   },
@@ -725,6 +805,7 @@
     "uz": "Choynak uchun grelka",
     "ru": true,
     "price": 110000,
+    "old": 210000,
     "from": false,
     "image": "https://images.uzum.uz/da492afncsnbbghpj2lg/t_product_540_high.jpg"
   },
@@ -734,6 +815,7 @@
     "uz": "\"Gullar\" pardalari",
     "ru": true,
     "price": 360000,
+    "old": 720000,
     "from": false,
     "image": "https://images.uzum.uz/dajr5pfvj3hq80c130k0/t_product_540_high.jpg"
   },
@@ -743,6 +825,7 @@
     "uz": "\"Gullar\" tullari",
     "ru": true,
     "price": 360000,
+    "old": 720000,
     "from": false,
     "image": "https://images.uzum.uz/dajrlilkiblcbcb6f1e0/t_product_540_high.jpg"
   },
@@ -752,6 +835,7 @@
     "uz": "Stul uchun qavilgan yostiq-o‘rindiq",
     "ru": true,
     "price": 80000,
+    "old": 280000,
     "from": true,
     "image": "https://images.uzum.uz/dan7ck7vj3hq80c336kg/t_product_540_high.jpg"
   },
@@ -761,6 +845,7 @@
     "uz": "To‘shak uchun yopinchiq-adyol",
     "ru": true,
     "price": 600000,
+    "old": 1200000,
     "from": true,
     "image": "https://images.uzum.uz/dan8a0o4u16t4d1ssru0/t_product_540_high.jpg"
   },
@@ -770,6 +855,7 @@
     "uz": "Stul uchun o‘rindiq, to‘plamda 2 dona",
     "ru": true,
     "price": 180000,
+    "old": 500000,
     "from": false,
     "image": "https://images.uzum.uz/darsbh1g2sgkmd9fuj20/t_product_540_high.jpg"
   },
@@ -779,6 +865,7 @@
     "uz": "Stulga o‘rindiq zig‘ir tolali mato 2 dona to‘plamda",
     "ru": true,
     "price": 180000,
+    "old": 500000,
     "from": false,
     "image": "https://images.uzum.uz/darsquj4kamtgrh3lt10/t_product_540_high.jpg"
   },
@@ -788,6 +875,7 @@
     "uz": "Choynak uchun grelka",
     "ru": true,
     "price": 150000,
+    "old": 250000,
     "from": false,
     "image": "https://images.uzum.uz/dauh28fm6mg6a1brddr0/t_product_540_high.jpg"
   },
@@ -797,6 +885,7 @@
     "uz": "Gometrik naqshli parda O‘lchami 1,50X2,70, 1 dona",
     "ru": true,
     "price": 200000,
+    "old": 500000,
     "from": false,
     "image": "https://images.uzum.uz/db0f2qhg2sgkmd9hf9l0/t_product_540_high.jpg"
   },
@@ -806,6 +895,7 @@
     "uz": "Dekorativ yostiq jildi",
     "ru": true,
     "price": 60000,
+    "old": 100000,
     "from": true,
     "image": "https://images.uzum.uz/dbdiiu2lq9qc73fdrmjg/t_product_540_high.jpg"
   },
@@ -815,6 +905,7 @@
     "uz": "Dekorativ yostiq jildlari",
     "ru": true,
     "price": 90000,
+    "old": 150000,
     "from": true,
     "image": "https://images.uzum.uz/dblgts36mlrs738r7uh0/t_product_540_high.jpg"
   },
@@ -824,6 +915,7 @@
     "uz": "Zich matodan tayyorlangan dekorativ yostiq jildlari. O‘lchami 40X40",
     "ru": true,
     "price": 80000,
+    "old": 150000,
     "from": true,
     "image": "https://images.uzum.uz/dblhg6g71o5c73f1ttgg/t_product_540_high.jpg"
   },
@@ -833,6 +925,7 @@
     "uz": "Universal gilamcha",
     "ru": true,
     "price": 130000,
+    "old": 250000,
     "from": false,
     "image": "https://images.uzum.uz/dbm6pbrgc6hc739b4okg/t_product_540_high.jpg"
   },
@@ -842,6 +935,7 @@
     "uz": "Ko'p qirrali gilam, Bolalar va hayvonlar uchun",
     "ru": true,
     "price": 110000,
+    "old": 250000,
     "from": false,
     "image": "https://images.uzum.uz/dbm71d9i8djc738ur8v0/t_product_540_high.jpg"
   },
@@ -851,6 +945,7 @@
     "uz": "Rim pardalari 1,12X1,75",
     "ru": true,
     "price": 450000,
+    "old": 900000,
     "from": true,
     "image": "https://images.uzum.uz/dbmudeb6mlrs738rrn30/t_product_540_high.jpg"
   },
@@ -860,6 +955,7 @@
     "uz": "Dekorativ yostiq sumkasi",
     "ru": true,
     "price": 70000,
+    "old": 200000,
     "from": false,
     "image": "https://images.uzum.uz/dbmv643gc6hc739bfg90/t_product_540_high.jpg"
   },
@@ -869,6 +965,7 @@
     "uz": "Dekorativ yostiq jildlari",
     "ru": true,
     "price": 70000,
+    "old": 150000,
     "from": false,
     "image": "https://images.uzum.uz/dbphhh6o39bc73a9b7o0/t_product_540_high.jpg"
   },
@@ -878,6 +975,7 @@
     "uz": "Fermuarli dekorativ yostiq jildlari",
     "ru": true,
     "price": 60000,
+    "old": 100000,
     "from": false,
     "image": "https://images.uzum.uz/dbvh2concjuc73edmd50/t_product_540_high.jpg"
   },
@@ -887,6 +985,7 @@
     "uz": "Fermuarli dekorativ yostiq jildlari",
     "ru": true,
     "price": 50000,
+    "old": 120000,
     "from": false,
     "image": "https://images.uzum.uz/dc7dtprf7bnc73cbui60/t_product_540_high.jpg"
   },
@@ -896,6 +995,7 @@
     "uz": "Fermuarli dekorativ yostiq jildlari",
     "ru": true,
     "price": 50000,
+    "old": 120000,
     "from": false,
     "image": "https://images.uzum.uz/dc7fknoncjuc73eghir0/t_product_540_high.jpg"
   },
@@ -905,6 +1005,7 @@
     "uz": "Dekorativ yostiq jildlari",
     "ru": true,
     "price": 40000,
+    "old": 100000,
     "from": true,
     "image": "https://images.uzum.uz/dc83vvs8jgjs73eq3jf0/t_product_540_high.jpg"
   },
@@ -914,6 +1015,7 @@
     "uz": "Dasturxon yozish uchun salfetkalar",
     "ru": true,
     "price": 130000,
+    "old": 160000,
     "from": true,
     "image": "https://images.uzum.uz/dcelkj0ncjuc73ej23h0/t_product_540_high.jpg"
   },
@@ -923,6 +1025,7 @@
     "uz": "Jakarddan yasalgan dekorativ yostiq jildlari",
     "ru": true,
     "price": 100000,
+    "old": 150000,
     "from": true,
     "image": "https://images.uzum.uz/dchc8sk2pdmc73f7e690/t_product_540_high.jpg"
   },
@@ -932,6 +1035,7 @@
     "uz": "Bezakli yostiq jildlari 40X40",
     "ru": true,
     "price": 80000,
+    "old": 100000,
     "from": true,
     "image": "https://images.uzum.uz/dchcoslgksqs73dlkojg/t_product_540_high.jpg"
   },
@@ -941,6 +1045,7 @@
     "uz": "Bezakli yostiq jildlari. 40X40",
     "ru": true,
     "price": 55000,
+    "old": 80000,
     "from": true,
     "image": "https://images.uzum.uz/dchd7kr48nfc73augun0/t_product_540_high.jpg"
   },
@@ -950,6 +1055,7 @@
     "uz": "Baxmal gulchambar 2,40 m",
     "ru": true,
     "price": 200000,
+    "old": 300000,
     "from": false,
     "image": "https://images.uzum.uz/dcjbo9k2pdmc73f84ek0/t_product_540_high.jpg"
   }
