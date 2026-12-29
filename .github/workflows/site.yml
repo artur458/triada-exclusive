@@ -31,7 +31,15 @@ jobs:
         shell: pwsh
         env:
           UZUM_API_KEY: ${{ secrets.UZUM_API_KEY }}
-        run: ./update-products.ps1
+        run: |
+          try { ./update-products.ps1 }
+          catch {
+            # show the reason on the run page; the key is never printed
+            $msg = "$($_.Exception.Message)" -replace "`r|`n", ' '
+            if ($env:UZUM_API_KEY) { $msg = $msg.Replace($env:UZUM_API_KEY.Trim(), '***') }
+            Write-Host "::error::Uzum: $msg"
+            exit 1
+          }
 
       - name: Сохранить новый список
         if: steps.update.outcome == 'success'

@@ -8,11 +8,15 @@ param(
 $ErrorActionPreference = 'Stop'
 
 if (-not $env:UZUM_API_KEY) { throw 'UZUM_API_KEY is not set.' }
-$headers = @{ Authorization = $env:UZUM_API_KEY; Accept = 'application/json' }
+$key = $env:UZUM_API_KEY.Trim()
+$headers = @{ Authorization = $key; Accept = 'application/json' }
+# Uzum expects the bare key, which PowerShell 7 would otherwise reject as a malformed header
+$extra = @{}
+if ((Get-Command Invoke-WebRequest).Parameters.ContainsKey('SkipHeaderValidation')) { $extra.SkipHeaderValidation = $true }
 
 function Get-Api([string]$path) {
     # read bytes and decode as UTF-8 so Russian titles stay intact
-    $r = Invoke-WebRequest -Uri "$BaseUrl$path" -Headers $headers -UseBasicParsing -TimeoutSec 60
+    $r = Invoke-WebRequest -Uri "$BaseUrl$path" -Headers $headers -UseBasicParsing -TimeoutSec 60 @extra
     [Text.Encoding]::UTF8.GetString($r.RawContentStream.ToArray()) | ConvertFrom-Json
 }
 
