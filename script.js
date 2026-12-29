@@ -45,6 +45,18 @@ function render() {
     const text = normalize(`${p.title} ${p.uz || ''}`);
     return words.every((w) => text.includes(w));
   });
+  const off = (p) => (p.old > p.price ? 1 - p.price / p.old : 0);
+  const sorters = {
+    title: (a, b) => a.title.localeCompare(b.title, 'ru'),
+    cheap: (a, b) => a.price - b.price,
+    expensive: (a, b) => b.price - a.price,
+    discount: (a, b) => off(b) - off(a),
+  };
+  const sort = $('#sort').value;
+  if (sorters[sort]) found.sort(sorters[sort]);
+  // сортировка по скидке видна, только когда есть товары со старой ценой
+  const option = $('#sort option[value="discount"]');
+  option.hidden = option.disabled = !items.some((p) => off(p) > 0);
   more.hidden = found.length <= limit;
   $('#empty').hidden = found.length > 0;
   grid.innerHTML = found.slice(0, limit)
@@ -57,7 +69,7 @@ function render() {
         <div class="card__body">
           <h3>${escapeHtml(p.title)}</h3>
           <p class="price">${p.from ? 'от ' : ''}${money(p.price)}${p.old ? `<s>${money(p.old)}</s>` : ''}</p>
-          <span class="card__cta">Заказать на Uzum</span>
+          <span class="card__cta"><i class="i i-shopping_bag" aria-hidden="true"></i>Заказать на Uzum</span>
         </div>
       </a>`)
     .join('');
@@ -69,7 +81,7 @@ fetch('products.json', { cache: 'no-cache' })
   .then((list) => {
     if (!Array.isArray(list) || !list.length) return;
     items = list.map((p) => ({
-      title: p.title, uz: p.uz, price: p.price, old: 0, from: p.from, image: p.image,
+      title: p.title, uz: p.uz, price: p.price, old: p.old || 0, from: p.from, image: p.image,
       url: `https://uzum.uz/ru/product/tovar-${Number(p.id)}`,
     }));
     render();
@@ -78,6 +90,7 @@ fetch('products.json', { cache: 'no-cache' })
   })
   .catch(() => {});
 
+$('#sort').addEventListener('change', () => { limit = 12; render(); });
 render();
 $('#search').addEventListener('input', (e) => {
   query = e.target.value;

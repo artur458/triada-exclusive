@@ -55,12 +55,16 @@ foreach ($shop in $shops) {
             $uz = [string]$p.title
             $ru = $known["$($p.productId)|$uz"]
             if (-not $ru) { $ru = Get-RussianTitle $p.productId; Start-Sleep -Milliseconds 300 }
+            $oldPrice = 0
+            foreach ($sku in $skus) { if ($sku.price -eq $prices[0] -and $sku.fullPrice -gt $sku.price) { $oldPrice = [long]$sku.fullPrice } }
+            if (-not $reported) { $reported = $true; Write-Host "::notice::SKU fields: $(($skus[0].PSObject.Properties.Name | Where-Object { $_ -match 'price|discount' }) -join ', ')" }
             [void]$products.Add([ordered]@{
                 id    = [long]$p.productId
                 title = $(if ($ru) { $ru } else { $uz })
                 uz    = $uz
                 ru    = [bool]$ru
                 price = $prices[0]
+                old   = $oldPrice
                 from  = ($prices[0] -ne $prices[-1])
                 image = [string]$image
             })
