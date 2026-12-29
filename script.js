@@ -136,3 +136,12 @@ fetch('stats.json', { cache: 'no-cache' })
     $('#stat-reviews-label').textContent = plural(s.reviews, 'отзыв', 'отзыва', 'отзывов');
   })
   .catch(() => {});
+
+// Блик на стеклянных блоках следует за курсором
+document.addEventListener('pointermove', (e) => {
+  const el = e.target.closest?.('.card, .cat, .steps li');
+  if (!el) return;
+  const box = el.getBoundingClientRect();
+  el.style.setProperty('--x', `${e.clientX - box.left}px`);
+  el.style.setProperty('--y', `${e.clientY - box.top}px`);
+}, { passive: true });

@@ -63,7 +63,7 @@ jobs:
       - name: Собрать файлы сайта
         run: |
           mkdir _site
-          cp index.html style.css script.js logo.png _site/
+          cp index.html style.css script.js logo.png logo-clear.png _site/
           for f in products.json stats.json; do if [ -f $f ]; then cp $f _site/; fi; done
 
       - uses: actions/upload-pages-artifact@v3
