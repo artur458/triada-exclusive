@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Triada Exclusive — шторы и домашний текстиль</title>
+  <meta name="description" content="Triada Exclusive: шторы, тюль, наволочки, сидушки, салфетки и раннеры. Заказ через Uzum Market, салон на улице Олтинтепа 247.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header__row">
+    <a class="brand" href="#top"><img src="logo.png" alt="Triada Exclusive" width="800" height="478"></a>
+    <nav class="nav" id="nav">
+      <a href="#categories">Категории</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#order">Как заказать</a>
+      <a href="#contacts">Контакты</a>
+      <a class="btn btn--small" href="https://uzum.uz/ru/shop/triada" target="_blank" rel="noopener">Заказать на Uzum</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="curtain curtain--left" aria-hidden="true"></div>
+    <div class="curtain curtain--right" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow">Шторы и домашний текстиль</p>
+        <h1>Уют, который <em>шьётся</em> для вашего дома</h1>
+        <p class="lead">Шторы, тюль, наволочки, сидушки, салфетки и раннеры. Индивидуальный подход и эксклюзивные решения от Triada Exclusive.</p>
+        <div class="actions">
+          <a class="btn" href="https://uzum.uz/ru/shop/triada" target="_blank" rel="noopener">Заказать на Uzum</a>
+          <a class="btn btn--ghost" href="https://t.me/Triadaexcluziv" target="_blank" rel="noopener">Наш Telegram-канал</a>
+        </div>
+        <ul class="stats">
+          <li><b data-count="4.8">4.8</b><span>рейтинг на Uzum</span></li>
+          <li><b data-count="311">311</b><span>заказов</span></li>
+          <li><b data-count="91">91</b><span>отзыв</span></li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <img class="hero__logo" src="logo.png" alt="Логотип Triada Exclusive" width="800" height="478">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Что у нас есть</p>
+        <h2>Всё для окон, стола и дивана</h2>
+      </div>
+      <div class="cats">
+        <a class="cat reveal" style="--c:#0a8fe0" href="#catalog" data-go="curtains"><h3>Шторы и тюль</h3><p>Римские шторы, «Кораблик» и пошив в салоне штор.</p></a>
+        <a class="cat reveal" style="--c:#ff0a7a" href="#catalog" data-go="pillows"><h3>Наволочки</h3><p>Жаккард и матовый атлас, на молнии, комплекты.</p></a>
+        <a class="cat reveal" style="--c:#ffb300" href="#catalog" data-go="table"><h3>Для стола</h3><p>Салфетки, раннеры и грелки на чайник.</p></a>
+        <a class="cat reveal" style="--c:#8fb000" href="#catalog" data-go="seats"><h3>Сидушки и коврики</h3><p>Стёганые подушки на стулья и универсальные коврики.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="catalog">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Каталог</p>
+        <h2>Популярные товары</h2>
+        <p>Нажмите на товар — откроется его страница на Uzum, где можно оформить заказ.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр товаров">
+        <button class="chip is-active" data-filter="all">Все</button>
+        <button class="chip" data-filter="curtains">Шторы</button>
+        <button class="chip" data-filter="pillows">Наволочки</button>
+        <button class="chip" data-filter="table">Для стола</button>
+        <button class="chip" data-filter="seats">Сидушки и коврики</button>
+      </div>
+      <div class="products" id="products"></div>
+      <p class="note">Цены указаны по данным Uzum Market на 29.12.2026 и могут измениться. Актуальная цена — на странице товара.</p>
+      <div class="center">
+        <a class="btn" href="https://uzum.uz/ru/shop/triada" target="_blank" rel="noopener">Весь ассортимент на Uzum</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Просто и быстро</p>
+        <h2>Как заказать</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><h3>Выберите товар</h3><p>В каталоге на сайте или в нашем магазине на Uzum.</p></li>
+        <li class="reveal"><h3>Оформите на Uzum</h3><p>Добавьте в корзину и выберите пункт выдачи.</p></li>
+        <li class="reveal"><h3>Заберите заказ</h3><p>Нужен пошив или совет по шторам? Напишите нам или приезжайте в салон.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="contacts">
+    <div class="wrap contacts">
+      <div class="reveal">
+        <p class="eyebrow">Обратная связь</p>
+        <h2>Triada Exclusive</h2>
+        <p>Шторы и домашний текстиль.</p>
+        <ul class="list">
+          <li><span>Наш канал</span><a href="https://t.me/Triadaexcluziv" target="_blank" rel="noopener">t.me/Triadaexcluziv — новинки и акции</a></li>
+          <li><span>Telegram</span><a href="https://t.me/DinaFasahova" target="_blank" rel="noopener">@DinaFasahova</a></li>
+          <li><span>Дина</span><a href="tel:+998901679661">+998 90 167-96-61</a></li>
+          <li><span>Салон</span><a href="tel:+998903511014">+998 90 351-10-14</a></li>
+          <li><span>Салон штор</span><a href="tel:+998555169661">55 516-96-61</a></li>
+          <li><span>Адрес</span><a href="https://yandex.uz/maps/?text=%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9E%D0%BB%D1%82%D0%B8%D0%BD%D1%82%D0%B5%D0%BF%D0%B0%20247" target="_blank" rel="noopener">улица Олтинтепа 247 — открыть на карте</a></li>
+        </ul>
+      </div>
+      <form class="form reveal" id="form">
+        <h3>Напишите нам</h3>
+        <label>Ваше имя<input name="name" autocomplete="name" required></label>
+        <label>Телефон<input name="phone" type="tel" autocomplete="tel" placeholder="+998" required></label>
+        <label>Сообщение<textarea name="message" rows="4" placeholder="Например: нужны шторы в гостиную" required></textarea></label>
+        <button class="btn" type="submit">Отправить в Telegram</button>
+        <p class="form__status" id="status" role="status">Откроется чат с Диной с готовым текстом — останется нажать «Отправить».</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">© <span id="year">2026</span> Triada Exclusive · Шторы и домашний текстиль · <a href="https://t.me/Triadaexcluziv" target="_blank" rel="noopener">Telegram-канал</a></div>
+</footer>
+
+<div class="bar">
+  <a href="tel:+998901679661">Позвонить</a>
+  <a class="bar__main" href="https://uzum.uz/ru/shop/triada" target="_blank" rel="noopener">Заказать</a>
+  <a href="https://t.me/Triadaexcluziv" target="_blank" rel="noopener">Telegram</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

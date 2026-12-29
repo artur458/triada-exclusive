@@ -1,0 +1,55 @@
+name: Обновить товары и опубликовать сайт
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 */3 * * *'   # каждые 3 часа
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Загрузить товары с Uzum
+        id: update
+        continue-on-error: true   # если Uzum недоступен, сайт остаётся с прежним списком
+        shell: pwsh
+        env:
+          UZUM_API_KEY: ${{ secrets.UZUM_API_KEY }}
+        run: ./update-products.ps1
+
+      - name: Сохранить новый список
+        if: steps.update.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add products.json
+          git diff --cached --quiet || (git commit -m "Обновлены товары" && git push)
+
+      - name: Собрать файлы сайта
+        run: |
+          mkdir _site
+          cp index.html style.css script.js logo.png _site/
+          if [ -f products.json ]; then cp products.json _site/; fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
