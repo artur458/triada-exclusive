@@ -25,6 +25,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: probe
+        shell: pwsh
+        run: |
+          try { $s = (Invoke-WebRequest -Uri 'https://uzum.uz/ru/product/tovar-1167101' -TimeoutSec 30).StatusCode }
+          catch { $s = $_.Exception.Message }
+          Write-Host "::warning::Product page: $s"
       - name: Обновить рейтинг, заказы и отзывы
         id: stats
         continue-on-error: true
