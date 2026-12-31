@@ -1046,7 +1046,7 @@
     "ru": true,
     "price": 55000,
     "old": 80000,
-    "from": true,
+    "from": false,
     "image": "https://images.uzum.uz/dchd7kr48nfc73augun0/t_product_540_high.jpg"
   },
   {
